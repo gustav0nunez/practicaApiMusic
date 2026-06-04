@@ -1,11 +1,11 @@
-import { StatusBar } from 'expo-status-bar';
-import { Text, View } from 'react-native';
-import  Main  from './src/components/Main';
+import { StatusBar } from "expo-status-bar";
+import Navegacion from "./src/navegacion/Navegacion";
 
 export default function App() {
   return (
-    <View>
-      <Main/>
-    </View>
+    <>
+      <Navegacion />
+      <StatusBar style="auto" />
+    </>
   );
-};
+}

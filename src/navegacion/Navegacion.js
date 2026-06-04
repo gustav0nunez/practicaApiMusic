@@ -11,12 +11,18 @@ const MyTabs = () => {
       <Tab.Screen
         name="Home"
         component={Home}
-        options={{ tabBarLabel: "Inicio" tabBarIcon: () => {
-            
-        }}}
-        
+        options={{
+          tabBarLabel: "Inicio",
+          tabBarIcon: ({ color }) => (
+            <FontAwesome name="home" size={24} color={color} />
+          ),
+        }}
       />
-      <Tab.Screen name="Settings" component={Settings}  options={{tabBarLabel: ""}}/>
+      <Tab.Screen
+        name="Settings"
+        component={Settings}
+        options={{ tabBarLabel: "" }}
+      />
     </Tab.Navigator>
   );
 };
